@@ -10,7 +10,7 @@ catalog:
   "@doubleagent-so/agent-detector": 0.3.0
   "@fingerprintjs/botd": 2.0.0
   "@size-limit/file": ^14.1.0
-  "@types/node": ^24.0.0
+  "@types/node": ^26.0.0
   axe-core: ^4.13.0
   ghost-cursor: ^1.4.2
   happy-dom: ^20.14.5
