@@ -64,7 +64,11 @@ The detector puts nothing on `window` except, in the IIFE build, the `agentlens`
 
 ```ts
 export type Label =
-  "human-like" | "agent-likely" | "agent-unattributed" | "insufficient-data" | "abstain";
+  | "human-like"
+  | "agent-likely"
+  | "agent-unattributed"
+  | "insufficient-data"
+  | "abstain";
 export type AgentClass = "A" | "B" | "C";
 export type Confidence = "certain" | "high" | "medium" | "low";
 export type Cohort = "mouse" | "touch" | "keyboard" | "mixed" | "none";
