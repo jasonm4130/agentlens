@@ -161,7 +161,14 @@ export interface Folded {
 export function fold(x: Extractor, f: Features, tr: Transient, ...events: Ev[]): Folded {
   const actions: number[] = [];
   let tells = 0;
-  const sink: Sink = { action: (t) => void actions.push(t), tell: () => void tells++ };
+  const sink: Sink = {
+    action: (t) => {
+      actions.push(t);
+    },
+    tell: () => {
+      tells++;
+    },
+  };
   for (const e of events) x.fold(f, tr, e, sink);
   return { actions, tells: () => tells };
 }

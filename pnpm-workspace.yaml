@@ -7,14 +7,14 @@ catalog:
   "@arethetypeswrong/cli": ^0.18.5
   "@changesets/cli": ^3.0.3
   # Baselines are pinned exactly: the eval compares against a named version.
-  "@doubleagent-so/agent-detector": 0.3.0
+  "@doubleagent-so/agent-detector": 0.4.1
   "@fingerprintjs/botd": 2.0.0
   "@size-limit/file": ^14.1.0
   "@types/node": ^24.0.0
   axe-core: ^4.13.0
   ghost-cursor: ^1.4.2
   happy-dom: ^21.0.0
-  oxfmt: ^0.71.0
+  oxfmt: ^0.80.0
   oxlint: ^1.86.0
   oxlint-tsgolint: ^7.0.2003
   patchright: ^1.63.0
