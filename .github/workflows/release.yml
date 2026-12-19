@@ -15,6 +15,13 @@ concurrency:
   group: release-${{ github.ref }}
   cancel-in-progress: false
 
+env:
+  TURBO_API: ${{ vars.TURBO_REMOTE_CACHE_API }}
+  TURBO_TEAM: team_agentlens
+  TURBO_TOKEN: ${{ secrets.TURBO_REMOTE_CACHE_TOKEN }}
+  TURBO_REMOTE_CACHE_SIGNATURE_KEY: ${{ secrets.TURBO_REMOTE_CACHE_SIGNATURE_KEY }}
+  TURBO_CACHE: ${{ vars.TURBO_REMOTE_CACHE_API != '' && secrets.TURBO_REMOTE_CACHE_TOKEN != '' && secrets.TURBO_REMOTE_CACHE_SIGNATURE_KEY != '' && 'local:rw,remote:r' || 'local:rw' }}
+
 jobs:
   release:
     runs-on: ubuntu-latest

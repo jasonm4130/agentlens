@@ -53,3 +53,7 @@ The plan's absolute "≤50 ms of main thread over a scripted 60 s session at 4×
 - Whether tsdown can select the experimental `tsgo` dts generator; not needed while `isolatedDeclarations` is on.
 - Whether `changesets/action` can create GitHub Releases for a private package; M2 uses `gh release create` instead.
 - oxfmt's path to 1.0, and whether vitest browser mode is labelled stable.
+
+## Amendments
+
+- **2026-12-20:** Signed Turborepo remote caching is enabled on `main` CI pushes (`local:rw,remote:rw` when `TURBO_REMOTE_CACHE_API`, `TURBO_REMOTE_CACHE_TOKEN`, and `TURBO_REMOTE_CACHE_SIGNATURE_KEY` are configured; `local:rw` on PRs and unconfigured runs), and release tags read the remote cache (`local:rw,remote:r`). Local checkouts set `TURBO_CACHE_DIR` in `.envrc` to share cache entries across git worktrees, while `cacheDir: ".turbo/cache"` stays in `turbo.json` as the fallback when `.envrc` is not loaded.
