@@ -56,4 +56,4 @@ The plan's absolute "≤50 ms of main thread over a scripted 60 s session at 4×
 
 ## Amendments
 
-- **2026-12-20:** Signed Turborepo remote caching is enabled on `main` CI pushes (`local:rw,remote:rw` when `TURBO_REMOTE_CACHE_API`, `TURBO_REMOTE_CACHE_TOKEN`, and `TURBO_REMOTE_CACHE_SIGNATURE_KEY` are configured; `local:rw` on PRs and unconfigured runs), and release tags read the remote cache (`local:rw,remote:r`). Local checkouts set `TURBO_CACHE_DIR` in `.envrc` to share cache entries across git worktrees, while `cacheDir: ".turbo/cache"` stays in `turbo.json` as the fallback when `.envrc` is not loaded.
+- **2026-12-20:** Signed Turborepo remote caching is enabled on `main` CI pushes (`local:rw,remote:rw` when `TURBO_REMOTE_CACHE_API`, `TURBO_REMOTE_CACHE_TOKEN`, and `TURBO_REMOTE_CACHE_SIGNATURE_KEY` are configured; `local:rw` on PRs and unconfigured runs), and release tags read the remote cache (`local:rw,remote:r`). Local checkouts set `TURBO_CACHE_DIR` in a local, git-ignored `.envrc` to share cache entries across git worktrees, while `cacheDir: ".turbo/cache"` stays in `turbo.json` as the fallback when `.envrc` is not loaded.
