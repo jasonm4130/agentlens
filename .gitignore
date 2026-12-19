@@ -5,6 +5,7 @@ coverage/
 .DS_Store
 .env
 !.env.op
+.env.turbo.op
 harness/recorder/out/
 harness/runners-ts/out/
 __pycache__/
